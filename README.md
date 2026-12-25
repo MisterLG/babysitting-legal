@@ -1,8 +1,8 @@
-# trubblo-legal
+# babysitting-legal
 
-Rechtliche Seiten und Hilfeseite zur iOS-App **Trubblo**, einem Babysitter-Spiel.
+Rechtliche Seiten und Hilfeseite zur iOS-App **Babysitting: Baby Care Games**, einem Babysitter-Spiel.
 
-Veröffentlicht über GitHub Pages: <https://misterlg.github.io/trubblo-legal/>
+Veröffentlicht über GitHub Pages: <https://misterlg.github.io/babysitting-legal/>
 
 | Seite | Zweck |
 |---|---|
